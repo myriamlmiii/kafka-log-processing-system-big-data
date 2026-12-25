@@ -1,5 +1,24 @@
 # Distributed Log Processing with Apache Kafka
 
+**[Run the interactive demo ↗](https://myriamlmiii.github.io/myriamlmiii/#kafka)** · [Experiment index](https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md)
+
+When does adding a consumer stop helping? This round-robin assignment gives each partition to one member per group. Independent groups replay the stream. Each partition contains one example message.
+
+### Run the example locally
+
+I built this standalone JavaScript example to make the project easy to try. It runs on Node.js 20 or newer with no packages, sign-in or external services. The browser and command line use the same calculation.
+
+```sh
+node demo/kafka.js '[6, 3, 2]'
+node --test demo/kafka.test.cjs
+```
+
+[Implementation](demo/kafka.js) · [Tests](demo/kafka.test.cjs) · [Example input and output](demo/example.json)
+
+**Original project stack** · Apache Kafka · Docker
+
+---
+
 An advanced implementation of real-time log processing using Apache Kafka's producer-consumer architecture, featuring consumer groups, load balancing, and fanout configurations for scalable data streaming.
 
 ## 🎯 Project Overview
